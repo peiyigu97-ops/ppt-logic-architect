@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="710" viewBox="0 0 1240 710" role="img" aria-labelledby="title desc">
+  <title id="title">Fictional research example: scope a conclusion to its evidence</title>
+  <desc id="desc">Fictional data from the included research example. In a single scripted trace, power falls from 9.8 to 6.5 mW. In an eight-person pilot, adaptive heart-rate error is 1.3, 2.3, and 4.6 bpm for rest, walk, and run respectively; the threshold is 3 bpm. Only rest and walk qualify for the proposed field study.</desc>
+  <rect width="1240" height="710" rx="20" fill="#f4f3ec"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="55" y="33" width="245" height="29" rx="14" fill="#173c3d"/><text x="72" y="52" fill="#fff" font-size="14" font-weight="bold">FICTIONAL WORKED EXAMPLE</text>
+    <text x="55" y="107" font-size="34" font-weight="bold" fill="#133d3c">When one result is positive, but another fails.</text>
+    <text x="55" y="139" font-size="17" fill="#475c55">Research progress review · Evidence items E2–E7 · from the bundled demonstration</text>
+    <rect x="55" y="178" width="531" height="338" rx="14" fill="#fff" stroke="#c4d2c8"/>
+    <rect x="610" y="178" width="575" height="338" rx="14" fill="#fff" stroke="#c4d2c8"/>
+    <text x="78" y="216" font-size="15" font-weight="bold" fill="#27766b">01  POWER  /  SINGLE SCRIPTED TRACE</text>
+    <text x="78" y="253" font-size="25" font-weight="bold" fill="#133d3c">33.7% lower average power</text>
+    <text x="78" y="280" font-size="16" fill="#4a5c54">Passes the ≥25% energy reduction criterion.</text>
+    <text x="78" y="336" font-size="16" fill="#475c55">Fixed</text><rect x="178" y="316" width="343" height="30" rx="5" fill="#9ea6a0"/><text x="507" y="336" text-anchor="end" font-size="17" font-weight="bold" fill="#fff">9.8 mW</text>
+    <text x="78" y="400" font-size="16" fill="#475c55">Adaptive</text><rect x="178" y="380" width="228" height="30" rx="5" fill="#27766b"/><text x="393" y="400" text-anchor="end" font-size="17" font-weight="bold" fill="#fff">6.5 mW</text>
+    <text x="78" y="471" font-size="14" fill="#53665b">Limit: one run each; scripted activity mix.</text>
+    <text x="632" y="216" font-size="15" font-weight="bold" fill="#27766b">02  ACCURACY  /  8-PERSON PILOT</text>
+    <text x="632" y="253" font-size="25" font-weight="bold" fill="#133d3c">Running fails the criterion</text>
+    <text x="632" y="280" font-size="16" fill="#4a5c54">Mean absolute error (MAE), adaptive mode.</text>
+    <g font-size="15" fill="#475c55">
+      <text x="632" y="332">Rest</text><text x="632" y="389">Walk</text><text x="632" y="446">Run</text>
+    </g>
+    <rect x="712" y="312" width="110.5" height="25" rx="4" fill="#27766b"/><text x="831" y="331" font-size="16" font-weight="bold" fill="#133d3c">1.3</text>
+    <rect x="712" y="369" width="195.5" height="25" rx="4" fill="#27766b"/><text x="917" y="388" font-size="16" font-weight="bold" fill="#133d3c">2.3</text>
+    <rect x="712" y="426" width="391" height="25" rx="4" fill="#ac5747"/><text x="1113" y="445" font-size="16" font-weight="bold" fill="#873d30">4.6</text>
+    <line x1="967" y1="298" x2="967" y2="459" stroke="#795541" stroke-width="2" stroke-dasharray="5 5"/><text x="967" y="480" font-size="14" fill="#795541" text-anchor="middle">3 bpm threshold</text>
+    <rect x="55" y="544" width="1130" height="105" rx="14" fill="#173c3d"/>
+    <text x="78" y="572" font-size="15" font-weight="bold" fill="#9dd0bd">THESIS / EVIDENCE-BOUND DECISION</text>
+    <text x="78" y="608" font-size="24" font-weight="bold" fill="#ffffff">Recommend field study for rest and walking only.</text>
+    <text x="78" y="633" font-size="16" fill="#e2ebe3">Running not ready. Cause of the error remains a hypothesis; broader populations and real-world energy unverified.</text>
+    <text x="55" y="678" fill="#53665b" font-size="13">All numerical values and participants are fictional; illustration of the repository's reasoning method, not an empirical result.</text>
+  </g>
+</svg>
